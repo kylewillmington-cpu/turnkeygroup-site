@@ -43,7 +43,7 @@
     guest:{b:['stays','services'],note:'Book your next Gold Coast or Brisbane holiday. Guest extras coming soon.'},
     owner:{b:['bnbs','pro'],note:'Short-stay solutions, plus upgrades to make it stand out.'},
     host:{b:['bnbs','access','pro'],note:'One-on-one coaching, key handovers and upgrades.'},
-    keys:{b:['access'],note:'Main Beach, open 6am to 10pm.'}
+    keys:{b:['access'],note:'Main Beach, open 5:30am to 10:30pm.'}
   };
   var tiles=document.querySelectorAll('#ring .tile'),answer=document.getElementById('answer');
   var OP=document.getElementById('opts');if(OP)OP.addEventListener('click',function(e){
