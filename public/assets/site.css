@@ -2,7 +2,7 @@
 /* Layout: parent-brand page. Split hero (headline + chooser left, 2x2 brand key-ring right), fact strip, four alternating brand rows each with a live-looking visual, charcoal journey band, closing CTA band. Single light look to match the other TurnKey sites. */
 :root{
   --bg:#f7f7f7; --paper:#ffffff; --warm:#faf6f1; --ink:#222222; --muted:#6a6a6a; --line:#ebe7e3;
-  --coral:#ff474f; --coral-dark:#e8343c; --coral-soft:#fff1f1;
+  --coral:#ff474f; --coral-dark:#c8202b; --coral-btn:#dc2d36; --coral-ink:#d6262f; --coral-soft:#fff1f1;
   --char:#222222; --char-2:#2c2c2c; --char-line:#3a3a3a; --on-char:#ffffff; --on-char-muted:#b5b5b5;
   --sans:"Plus Jakarta Sans",ui-sans-serif,system-ui,-apple-system,sans-serif;
   --serif:Georgia,"Times New Roman",serif;
@@ -13,7 +13,7 @@
 [hidden]{display:none!important}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-body{background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
 .wrap{max-width:1240px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
 h1,h2,h3{margin:0;text-wrap:balance}
 h1{font-size:clamp(2.6rem,5.6vw,4.4rem);font-weight:800;letter-spacing:-.06em;line-height:1.02}
@@ -21,9 +21,9 @@ h1 em,h2 em{font-family:var(--serif);font-style:italic;font-weight:400;color:var
 h2{font-size:clamp(2rem,4.2vw,3.2rem);font-weight:800;letter-spacing:-.055em;line-height:1.04}
 h3{font-size:1.3rem;font-weight:800;letter-spacing:-.03em;line-height:1.15}
 p{margin:0}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.76rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--coral)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.76rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--coral-ink)}
 .eyebrow::before{content:"";width:18px;height:2px;background:currentColor}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 20px;border-radius:var(--r);border:1px solid var(--coral);background:var(--coral);color:#fff;font:700 .95rem var(--sans);text-decoration:none;cursor:pointer;transition:background .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 20px;border-radius:var(--r);border:1px solid var(--coral-btn);background:var(--coral-btn);color:#fff;font:700 .95rem var(--sans);text-decoration:none;cursor:pointer;transition:background .15s}
 .btn:hover{background:var(--coral-dark);border-color:var(--coral-dark)}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
 .btn.ghost:hover{background:var(--ink);color:#fff}

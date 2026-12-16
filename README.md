@@ -7,3 +7,11 @@ Live site: https://turnkeygroup.com.au (Cloudflare, Netalyst account). Moved fro
 - `wrangler.jsonc` – Cloudflare settings.
 
 Every push to `main` deploys automatically through Cloudflare Workers Builds.
+
+## Home page
+
+Built, not hand-edited: `python3 tools/build_home.py` writes `public/index.html` from `tools/home.html` and the files in `data/`.
+
+- `data/reviews.json` – real public Airbnb reviews, exact wording, first names only. Never add private guest feedback.
+- `data/clients.json` – consulting clients' real words (`name`, `place`, `work`, `quote`), added only with their OK. The section stays hidden while this is empty.
+- Divisions, their offers and the "Coming soon" tags are in the `DIV` list in `tools/build_home.py`.
