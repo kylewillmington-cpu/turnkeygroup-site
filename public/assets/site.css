@@ -827,3 +827,8 @@ footer{padding-top:60px}
 .tool-code .copy.done{background:var(--coral)}
 .tool-how{font-size:.86rem}
 .tool-how b{color:var(--ink)}
+
+.tools.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:901px){.tb-item.all{grid-column:span 2}}
+@media (max-width:900px){.tools.two{grid-template-columns:1fr}}
+.tool-code .copy{display:inline-grid;place-items:center;line-height:1}
