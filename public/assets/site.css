@@ -207,8 +207,8 @@ footer .legal button{background:none;border:0;padding:0;font:inherit;color:#fff;
 .dlg .db p{margin:0}
 .dlg .db b{color:var(--ink)}
 
-.visual.hub{place-items:end start;padding:0;min-height:420px;overflow:hidden;background:#151515 url("/img/hub-wall.jpg") 50% 6%/cover no-repeat}
-.visual.hub::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,18,18,0) 45%,rgba(18,18,18,.85) 100%)}
+.visual.hub{place-items:end start;padding:0;min-height:420px;overflow:hidden;background:#151515 url("/img/access-wall.webp") 50% 12%/cover no-repeat}
+.visual.hub::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,18,18,0) 34%,rgba(18,18,18,.86) 62%,rgba(18,18,18,.96) 100%)}
 .visual.hub .cap{position:relative;padding:32px 34px;color:#fff;display:grid;gap:6px}
 .visual.hub .loc{font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.9}
 .visual.hub .slogan{margin:0;font-size:clamp(1.6rem,3vw,2.3rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
@@ -686,6 +686,7 @@ h2 em::after{content:"";position:absolute;left:2%;right:2%;bottom:.02em;height:.
 .row .visual>.kb{position:absolute;inset:0;background:inherit;transform:scale(1.08);transition:transform 1.8s cubic-bezier(.2,.8,.2,1)}
 .row.in .visual>.kb,.row:hover .visual>.kb{transform:scale(1)}
 .row .visual .cap{z-index:2}
+.row .visual::before{z-index:1}
 .row .shelf>div,.row .sk-g>div,.perks>div{transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
 .row .shelf>div:hover,.row .sk-g>div:hover{transform:translateY(-3px)}
 .copy ul li{transition:transform .3s}
