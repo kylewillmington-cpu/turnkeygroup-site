@@ -4,9 +4,7 @@
 // Free Workers plan: hard daily request limit, no usage charges.
 import { EmailMessage } from "cloudflare:email";
 
-const FORMS = { "pro-launch": "TurnKey Pro", "services-launch": "TurnKey Services", "atlas-waitlist": "ATLAS Core" };
-// Extra fields the ATLAS Core application sends (each trimmed to 300 characters).
-const ATLAS_FIELDS = ["name", "business", "phone", "properties", "channel_manager", "other_systems", "pricing", "channels", "operation", "wants", "mode", "estimate", "consent"];
+const FORMS = { "pro-launch": "TurnKey Pro", "services-launch": "TurnKey Services" };
 const TO = "kyle@turnkeybnbs.com.au";
 const FROM = "notify@turnkeygroup.com.au";
 const EMAIL_RE = /^[^\s@]{1,64}@[^\s@]{1,190}\.[a-z]{2,}$/i;
@@ -30,13 +28,10 @@ async function notify(request, env) {
   const form = String(data["form-name"] || "");
   const email = String(data.email || "").trim().toLowerCase();
   const wantsHtml = (request.headers.get("accept") || "").includes("text/html");
-  const back = form === "services-launch" ? "/services/" : form === "atlas-waitlist" ? "/atlas/" : "/pro/";
+  const back = form === "services-launch" ? "/services/" : "/pro/";
 
   if (data["bot-field"]) return done(wantsHtml, back); // bots fill the hidden field
   if (!FORMS[form] || !EMAIL_RE.test(email)) return new Response("Please enter a valid email address.", { status: 400 });
-  const atlas = form === "atlas-waitlist";
-  if (atlas && data.consent !== "yes") return new Response("Please agree to be contacted.", { status: 400 });
-  const clean = (v) => String(v || "").replace(/[\r\n]+/g, " ").trim().slice(0, 300);
 
   const division = FORMS[form];
   const when = new Date().toISOString();
@@ -46,20 +41,19 @@ async function notify(request, env) {
     `From: TurnKey Group website <${FROM}>`,
     `To: ${TO}`,
     `Reply-To: ${email}`,
-    `Subject: ${atlas ? `New ATLAS Core application: ${clean(data.name) || email}` : `New ${division} launch sign-up`}`,
+    `Subject: New ${division} launch sign-up`,
     `Message-ID: <${crypto.randomUUID()}@turnkeygroup.com.au>`,
     `Date: ${new Date().toUTCString()}`,
     "MIME-Version: 1.0",
     "Content-Type: text/plain; charset=utf-8",
     "",
-    atlas ? "Someone applied for ATLAS Core and joined the waiting list." : `Someone asked to be emailed when ${division} launches.`,
+    `Someone asked to be emailed when ${division} launches.`,
     "",
     `Email: ${email}`,
-    ...(atlas ? ATLAS_FIELDS.map((k) => `${k.replace(/_/g, " ")}: ${clean(data[k])}`) : []),
     `Form: ${form}`,
     `Time (UTC): ${when}`,
     "",
-    atlas ? "They agreed to be contacted about ATLAS Core by email or phone (see the consent text on the page)." : "They agreed to one launch email (see the consent text on the page).",
+    "They agreed to one launch email (see the consent text on the page).",
   ].join("\r\n");
 
   try {
