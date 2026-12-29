@@ -15,4 +15,4 @@ A hub: every division with a link to its own site, then every Airbnb review. No 
 Built, not hand-edited: `python3 tools/build.py` writes `public/index.html` from `tools/home.html`, and sets the menu and footer on every other page.
 
 - Divisions and "Coming soon" are in the `DIV` list in `tools/build.py`.
-- `public/data/reviews.json` is real public Airbnb reviews only: first names, no property names, never private feedback. Show all of them, including the ones under 5 stars, because the page says it's every review.
+- `public/data/reviews.json` is real public Airbnb reviews only: first names, no property names, never private feedback. Only 4 and 5-star reviews are listed (Kyle, 29 Dec 2026), and the page says so. The average counts every review, so never work it out from this list.

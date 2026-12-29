@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds public/index.html from tools/home.html and public/data/reviews.json, and keeps the menu and footer the same on every page.
-The page is a hub: every TurnKey division with a link to its own site, then every Airbnb review. No offers here (Kyle, 29 Dec 2026).
+The page is a hub: every TurnKey division with a link to its own site, then the 4 and 5-star Airbnb reviews. No offers here (Kyle, 29 Dec 2026).
 public/data/reviews.json is only the built-in copy. Visitors get the live feed from /api/reviews (src/worker.js).
 Run: python3 tools/build.py"""
 import json,html,re,pathlib,datetime
