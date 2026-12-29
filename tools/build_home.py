@@ -12,7 +12,7 @@ STAR='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8
 # key, for whom, slogan, offers, button, link, inside page, tag
 SOON=' <span class="dv-tag dv-tag-s">Coming soon</span>'
 DIV=[('Stays','For guests','Your keys are <em>waiting.</em>',['Places to stay on the Gold Coast and in Brisbane','Most properties are pet friendly','Book online'],'Find a stay','https://turnkeystays.com.au','/stays/',''),
-('BnBs','For owners and hosts','Your BnB, made <em>turnkey.</em>',['One-on-one BnB consulting with Kyle','Pricing managed for you, every week','Listing upgrades and full Airbnb setup','*The First Key guide and Master Key program'],'Grow your BnB','https://turnkeybnbs.com.au','/bnbs/',''),
+('BnBs','For owners and hosts','Your BnB, made <em>turnkey.</em>',['One-on-one BnB consulting with Kyle','Pricing looked after, every week','Listing upgrades and full Airbnb setup','*The First Key guide and Master Key program'],'Grow your BnB','https://turnkeybnbs.com.au','/bnbs/',''),
 ('Access','For key handovers','Your keys, <em>sorted.</em>',['Key safes at Tumble on Tedder, Main Beach','Open 5:30am to 10:30pm, 7 days','Monthly or yearly, for hosts, cleaners and spare keys'],'Pick your box','https://turnkeyaccess.com.au','/access/',''),
 ('Pro','For hosts setting up','Your BnB, turned <em>pro.</em>',['Products guests notice the moment they walk in','Starter bundles for new listings','Downloadable host templates'],'Get launch updates','/pro/#notify','/pro/','Coming soon'),
 ('Services','For TurnKey guests','Extras for your stay, <em>sorted.</em>',['Your fridge stocked before you arrive','Extras booked for your exact stay','Help before, during and after'],'Get launch updates','/services/#notify','/services/','Coming soon'),
