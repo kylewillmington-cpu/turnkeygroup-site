@@ -10,10 +10,5 @@
     "not_found_handling": "404-page",
     "run_worker_first": ["/api/*"]
   },
-  // Sign-up emails go to Kyle. kyle@turnkeybnbs.com.au must be a verified
-  // destination in Email Routing for turnkeygroup.com.au.
-  "send_email": [
-    { "name": "EMAIL", "destination_address": "kyle@turnkeybnbs.com.au" }
-  ],
   "observability": { "enabled": true }
 }

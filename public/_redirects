@@ -1,3 +1,20 @@
-/atlas /bnbs/ 301
-/atlas/ /bnbs/ 301
-/atlas/* /bnbs/ 301
+# Inner pages retired 29 Dec 2026: the Group site is one page of links and reviews.
+/stays https://turnkeystays.com.au/ 302
+/stays/ https://turnkeystays.com.au/ 302
+/bnbs https://turnkeybnbs.com.au/ 302
+/bnbs/ https://turnkeybnbs.com.au/ 302
+/atlas https://turnkeybnbs.com.au/ 302
+/atlas/ https://turnkeybnbs.com.au/ 302
+/access https://turnkeyaccess.com.au/ 302
+/access/ https://turnkeyaccess.com.au/ 302
+/services https://turnkeyservices.com.au/ 302
+/services/ https://turnkeyservices.com.au/ 302
+/pro /#pro 302
+/pro/ /#pro 302
+/about / 302
+/about/ / 302
+/faq /contact/ 302
+/faq/ /contact/ 302
+/tech-we-use https://turnkeybnbs.com.au/#tools 302
+/tech-we-use/ https://turnkeybnbs.com.au/#tools 302
+/atlas/* https://turnkeybnbs.com.au/ 302
