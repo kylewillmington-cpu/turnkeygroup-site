@@ -8,7 +8,7 @@ const googleProof = () => new Response("google-site-verification: googlefaf71e6b
 
 // Kyle's mobile is private: it is only handed out from his business card page, on a tap, never in page source.
 // The key is the current half-minute, so number-harvesting bots reading the page or old links get nothing.
-const MOBILE = "+61436322508";
+const MOBILE = atob("KzYxNDM2MzIyNTA4"); // encoded so number-harvesting bots can't read it from the code
 const usable = (f) => Array.isArray(f?.reviews) && f.reviews.length > 0 && typeof f.average === "number";
 
 export default {
